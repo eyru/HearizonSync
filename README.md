@@ -585,6 +585,17 @@ Audiology Engine — Noise-Suppression Gain Core），并且这个核心是独�
 
 ---
 
+## 所属体系
+
+析言谛听（Xiyan Diting）现有三条产品线，另有一个委托开发项目：
+
+| 线 | 名称 | 内容 | 状态 |
+|---|---|---|---|
+| 语言 | **Dictysis**（析言） | 端侧中文语音识别蒸馏引擎，型号 Dictysis-7.77M / Dictysis-448M | 研发中 |
+| 听觉 | **Audysis**（谛听） | 人声增强与降噪算法：HAE-NSG Core、HAE-VAD Core（MIT）与 Audysis-NSG 2（专有） | 本仓库所属 |
+| 硬件 | **Ausculta** | 自有品牌助听器 | 名称预占，未立项 |
+| 委托 | **Specill-LLM** | 为第三方平台做的转写服务对齐项目，不属于以上产品线 | 交付中 |
+
 ## 同系列项目
 
 Hearizon 不是一个程序，是一条链路。各模块独立实现，可以只用其中一块：
